@@ -1,0 +1,10 @@
+# DNS Spoofing Detection Tool - Required Dependencies
+
+# Network packet capture and manipulation
+scapy>=2.5.0
+
+# DNS resolution library
+dnspython>=2.3.0
+
+# Cross-platform colored terminal output
+colorama>=0.4.6
